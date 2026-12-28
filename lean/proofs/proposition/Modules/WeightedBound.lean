@@ -78,4 +78,3 @@ theorem weighted_bound {d : ℕ} (hd : 2 ≤ d) (L : SmallMatrix d)
     mul_le_mul_of_nonneg_right t (sq_nonneg (hs L))]
 
 end C862
-#print axioms C862.weighted_bound

@@ -148,6 +148,5 @@ theorem cutoff_admissible {d : ℕ} (hd : 0 < d) : Admissible d (cutoff d) := by
   exact (weighted_bound hd' M hM hz w hw hw' sw).trans
     (mul_le_mul_of_nonneg_left hnorm (by positivity))
 
-#print axioms cutoff_admissible
 
 end C862

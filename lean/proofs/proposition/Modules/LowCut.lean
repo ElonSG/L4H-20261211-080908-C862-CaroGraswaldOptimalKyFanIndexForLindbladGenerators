@@ -51,4 +51,3 @@ theorem three_cut (L : Mat) (ht : trace L=0) (hn : L≠0)
   linarith only [c]
 
 end C862
-#print axioms C862.three_cut

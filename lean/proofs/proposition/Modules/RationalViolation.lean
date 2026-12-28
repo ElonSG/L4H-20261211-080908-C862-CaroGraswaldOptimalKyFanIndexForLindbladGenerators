@@ -133,4 +133,3 @@ theorem violation (hd : 2 ≤ d) (lo : 2*d-2 < k) (hi : k ≤ d*d) :
   linarith only [lb,eq,ub]
 
 end C862.Rational
-#print axioms C862.Rational.violation

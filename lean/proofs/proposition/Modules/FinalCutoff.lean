@@ -16,7 +16,5 @@ theorem exact_cutoff : ∃ k : ℕ → ℕ, Computable k ∧
     ∀ d : ℕ, 0 < d → IsGreatest {i : ℕ | Admissible d i} (k d) :=
   ⟨cutoff, cutoff_computable, fun _ hd => greatest_cutoff hd⟩
 
-#print axioms greatest_cutoff
-#print axioms exact_cutoff
 
 end C862

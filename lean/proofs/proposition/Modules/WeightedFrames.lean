@@ -124,6 +124,5 @@ theorem spectral_frame_bound (U V : Matrix ι κ ℂ) (W : Matrix ι ι ℂ) (f 
   rw [he]
   exact (diagonal_overlap_bound U' V' f).trans ht
 
-#print axioms spectral_frame_bound
 
 end C862

@@ -58,4 +58,3 @@ theorem weighted_cut (y w : ι → ℝ) (a : ∀ i, 0 ≤ w i) (b : ∀ i, w i �
   linarith only [g,c,mul_pos (sub_pos.mpr fail) (show 0 < A+T-2*y k by linarith)]
 
 end C862
-#print axioms C862.weighted_cut

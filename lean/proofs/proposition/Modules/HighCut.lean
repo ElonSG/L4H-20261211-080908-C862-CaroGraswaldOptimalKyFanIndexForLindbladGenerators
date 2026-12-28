@@ -86,4 +86,3 @@ theorem high_cut (hd : 4 ≤ d) (L : SmallMatrix d) (ht : trace L=0) (hn : L≠0
   exact aligned_cut hd hm L ht u ur v vr common p hp (rows _ p sv) top l b
 
 end C862
-#print axioms C862.high_cut
